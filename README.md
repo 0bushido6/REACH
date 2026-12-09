@@ -82,9 +82,6 @@ The toolbox: study tools, collection, prompt building and the tools that grow an
 
 This repository holds four sample pages and their source notes ([`02-wiki/`](02-wiki/), [`06-workflows/`](06-workflows/)), all built from public documents; the documents themselves are not included, and links to pages outside the sample show as unresolved.
 
-<!-- ## What I learned
-Brian: write this section yourself, in your own words, then remove these comment marks. -->
-
 ## How this was built
 
 I designed the method, the rules and the page types, chose every source and verified every page marked verified. The AI models (mainly Claude, through Claude Code) wrote most of the code and drafted the pages under the rules above. Third-party libraries in `site/assets/vendor/` keep their own licenses.
