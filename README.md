@@ -51,6 +51,24 @@ Pages are linked by ten relationship types (`is_a`, `part_of`, `example_of`, `su
 
 ![The knowledge map: pages colored by type, linked by typed relationships, in 2D or 3D](images/screenshot-map.png)
 
+## A tour of the site
+
+The home page: what REACH is, live counts from the vault, and how many pages are verified.
+
+![The REACH home page](images/screenshot-home.png)
+
+The workbench: structured analytic techniques in four stages, from collecting evidence to producing a brief.
+
+![The analysis workbench](images/screenshot-workbench.png)
+
+An instrument from the workbench, the evidence table: each fact gets its own row with its source, intelligence discipline, intelligence question and rating, and the site can fill the sources from the wiki's citations.
+
+![The evidence table instrument](images/screenshot-evidence-table.png)
+
+The toolbox: study tools, collection, prompt building and the tools that grow and check the wiki.
+
+![The toolbox](images/screenshot-toolbox.png)
+
 ## The tools
 
 | Tool | What it does |
