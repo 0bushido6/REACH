@@ -80,7 +80,7 @@ The toolbox: study tools, collection, prompt building and the tools that grow an
 | [`site/tools/page_builder.py`](site/tools/page_builder.py) | Writes new pages as drafts in the schema format. |
 | [`site/tools/lenses.py`](site/tools/lenses.py), [`narint.py`](site/tools/narint.py) | Collect every page's worldview lens into one report; manage a narrative-intelligence (NARINT) collection workspace. |
 
-To run the site: install Python 3, then double-click `REACH.bat` or run `python site/server.py`. This repository holds four sample pages and their source notes ([`02-wiki/`](02-wiki/), [`06-workflows/`](06-workflows/)), all built from public documents; the documents themselves are not included, and links to pages outside the sample show as unresolved.
+This repository holds four sample pages and their source notes ([`02-wiki/`](02-wiki/), [`06-workflows/`](06-workflows/)), all built from public documents; the documents themselves are not included, and links to pages outside the sample show as unresolved.
 
 <!-- ## What I learned
 Brian: write this section yourself, in your own words, then remove these comment marks. -->
