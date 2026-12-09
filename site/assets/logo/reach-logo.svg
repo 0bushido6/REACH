@@ -1,0 +1,65 @@
+<svg viewBox="-20 -20 980 370" width="1960" height="740" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="REACH: Repository of Evidence, Analysis, Concepts and Human judgment">
+  <title>REACH logo</title>
+  <style>
+    @font-face { font-family: "Orbitron"; font-weight: 900; src: url("../fonts/orbitron-latin-900-normal.woff2") format("woff2"); }
+    @font-face { font-family: "Rajdhani"; font-weight: 700; src: url("../fonts/rajdhani-latin-700-normal.woff2") format("woff2"); }
+  </style>
+      <defs>
+        <radialGradient id="iPlanetFill" cx="45%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#3d5876"/><stop offset="0.55" stop-color="#1b2a3b"/><stop offset="1" stop-color="#0a1018"/>
+        </radialGradient>
+        <linearGradient id="iSnow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4ff"/><stop offset="1" stop-color="#8fb4d4"/></linearGradient>
+        <linearGradient id="iChrome" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffffff"/><stop offset="0.44" stop-color="#cfe3f2"/><stop offset="0.5" stop-color="#5b7a99"/>
+          <stop offset="0.72" stop-color="#e8f4ff"/><stop offset="1" stop-color="#8fb4d4"/>
+        </linearGradient>
+        <clipPath id="iPlanetClip"><circle cx="120" cy="80" r="38"/></clipPath>
+        <clipPath id="iFront"><rect x="-40" y="80" width="320" height="100"/></clipPath>
+        <filter id="iGlow" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="iTextGlow" x="-10%" y="-40%" width="120%" height="180%">
+          <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+
+      <g>
+        <g transform="translate(-6 -2) scale(1.78)">
+          <path d="M 74 80 A 46 46 0 0 1 166 80" fill="none" stroke="#8fd3ff" stroke-opacity="0.4" stroke-width="1.2" filter="url(#iGlow)"/>
+          <g transform="rotate(-18 120 80)" fill="none" stroke-width="2.7" stroke-linecap="round" filter="url(#iGlow)">
+            <ellipse cx="120" cy="80" rx="114" ry="20" stroke="#ffb347"/>
+            <ellipse cx="120" cy="80" rx="107" ry="15.5" stroke="#4f86c6"/>
+            <ellipse cx="120" cy="80" rx="100" ry="11" stroke="#8fd3ff"/>
+          </g>
+          <circle cx="120" cy="80" r="38" fill="url(#iPlanetFill)"/>
+          <g clip-path="url(#iPlanetClip)">
+            <g>
+              <path d="M 76 120 L 84 100 L 91 92 L 97 85 L 101 89 L 106 86 L 112 94 L 118 100 L 166 104 L 166 120 Z" fill="#22344a"/>
+              <path d="M 82 120 L 93 105 L 100 97 L 106 87 L 111 77 L 115 66 L 118.5 54 L 121.5 62 L 124 70 L 126.5 60 L 130 46 L 133 57 L 136.5 67 L 141 77 L 149 88 L 158 98 L 166 106 L 166 120 Z" fill="#070b10"/>
+              <g>
+                <path d="M 118.5 54 L 115 66 L 112 74 L 116 71 L 118 76 L 120.5 68 L 121.5 62 Z" fill="url(#iSnow)" opacity="0.92"/>
+                <path d="M 130 46 L 127.5 57 L 126.5 62 L 129 59 L 131 66 L 134 70 L 133 57 Z" fill="url(#iSnow)" opacity="0.85"/>
+                <path d="M 136.5 67 L 139 77 L 144 81 L 141 77 Z" fill="url(#iSnow)" opacity="0.55"/>
+              </g>
+            </g>
+          </g>
+          <circle cx="120" cy="80" r="38" fill="none" stroke="#cfe3f2" stroke-width="1.1" filter="url(#iGlow)" transform="rotate(-90 120 80)"/>
+          <g transform="rotate(-18 120 80)" fill="none" stroke-width="2.7" stroke-linecap="round" clip-path="url(#iFront)" filter="url(#iGlow)">
+            <ellipse cx="120" cy="80" rx="114" ry="20" stroke="#ffb347"/>
+            <ellipse cx="120" cy="80" rx="107" ry="15.5" stroke="#4f86c6"/>
+            <ellipse cx="120" cy="80" rx="100" ry="11" stroke="#8fd3ff"/>
+          </g>
+        </g>
+        <g transform="translate(452 186) skewX(-10)">
+          <text x="0" y="0" font-family="Orbitron" font-weight="900" font-size="104" letter-spacing="8" fill="url(#iChrome)" stroke="#8fd3ff" stroke-width="1" filter="url(#iTextGlow)">REACH</text>
+        </g>
+      </g>
+      <g>
+        <g fill="none" stroke-width="3" filter="url(#iGlow)">
+          <line x1="452" y1="210" x2="930" y2="210" stroke="#ffb347"/>
+          <line x1="452" y1="219" x2="930" y2="219" stroke="#4f86c6"/>
+          <line x1="452" y1="228" x2="930" y2="228" stroke="#8fd3ff"/>
+        </g>
+        <text x="470" y="312" text-anchor="middle" font-family="Rajdhani" font-weight="700" font-size="22" letter-spacing="4.4" fill="#e8f4ff" filter="url(#iTextGlow)">REPOSITORY OF EVIDENCE, ANALYSIS, CONCEPTS AND HUMAN JUDGMENT</text>
+      </g>
+    </svg>

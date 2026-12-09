@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.extracts/
+01-sources/
+*.transcript.md
+*.vtt
+*.srt

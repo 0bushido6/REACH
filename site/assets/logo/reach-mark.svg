@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="480" height="320" role="img" aria-label="REACH logo: a mountain planet ringed like a black hole">
+  <title>REACH mark</title>
+  <defs>
+    <radialGradient id="planetFill" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#3d5876"/>
+      <stop offset="0.55" stop-color="#1b2a3b"/>
+      <stop offset="1" stop-color="#0a1018"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f4ff"/>
+      <stop offset="1" stop-color="#8fb4d4"/>
+    </linearGradient>
+    <clipPath id="planetClip"><circle cx="120" cy="80" r="38"/></clipPath>
+    <clipPath id="frontHalf"><rect x="-40" y="80" width="320" height="100"/></clipPath>
+  </defs>
+
+  <!-- lensed light arcing over the top of the planet -->
+  <path d="M 74 80 A 46 46 0 0 1 166 80" fill="none" stroke="#8fd3ff" stroke-opacity="0.35" stroke-width="1.2"/>
+
+  <!-- ring, back half (drawn behind the planet) -->
+  <g transform="rotate(-18 120 80)" fill="none" stroke-width="2.7" stroke-linecap="round">
+    <ellipse cx="120" cy="80" rx="114" ry="20" stroke="#ffb347"/>
+    <ellipse cx="120" cy="80" rx="107" ry="15.5" stroke="#4f86c6"/>
+    <ellipse cx="120" cy="80" rx="100" ry="11" stroke="#8fd3ff"/>
+  </g>
+
+  <!-- planet -->
+  <circle cx="120" cy="80" r="38" fill="url(#planetFill)"/>
+  <g clip-path="url(#planetClip)">
+    <!-- distant range -->
+    <path d="M 76 120 L 84 100 L 91 92 L 97 85 L 101 89 L 106 86 L 112 94 L 118 100 L 166 104 L 166 120 Z" fill="#22344a"/>
+    <path d="M 97 85 L 94 89 L 96 90 L 98 88 L 100 90 L 101 89 Z" fill="#cfe3f2" opacity="0.55"/>
+    <!-- twin-peaked mountain -->
+    <path d="M 82 120 L 93 105 L 100 97 L 106 87 L 111 77 L 115 66 L 118.5 54 L 121.5 62 L 124 70 L 126.5 60 L 130 46 L 133 57 L 136.5 67 L 141 77 L 149 88 L 158 98 L 166 106 L 166 120 Z" fill="#070b10"/>
+    <!-- snow on the faces -->
+    <path d="M 118.5 54 L 115 66 L 112 74 L 116 71 L 118 76 L 120.5 68 L 121.5 62 Z" fill="url(#snow)" opacity="0.92"/>
+    <path d="M 130 46 L 127.5 57 L 126.5 62 L 129 59 L 131 66 L 134 70 L 133 57 Z" fill="url(#snow)" opacity="0.85"/>
+    <path d="M 136.5 67 L 139 77 L 144 81 L 141 77 Z" fill="url(#snow)" opacity="0.55"/>
+    <path d="M 104 91 L 109 85 L 112 90 L 107 95 Z" fill="url(#snow)" opacity="0.35"/>
+  </g>
+  <!-- photon ring -->
+  <circle cx="120" cy="80" r="38" fill="none" stroke="#cfe3f2" stroke-width="1.1" stroke-opacity="0.85"/>
+
+  <!-- ring, front half (drawn over the planet) -->
+  <g transform="rotate(-18 120 80)" fill="none" stroke-width="2.7" stroke-linecap="round" clip-path="url(#frontHalf)">
+    <ellipse cx="120" cy="80" rx="114" ry="20" stroke="#ffb347"/>
+    <ellipse cx="120" cy="80" rx="107" ry="15.5" stroke="#4f86c6"/>
+    <ellipse cx="120" cy="80" rx="100" ry="11" stroke="#8fd3ff"/>
+  </g>
+</svg>
